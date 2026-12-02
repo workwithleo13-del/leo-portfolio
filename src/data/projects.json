@@ -7,7 +7,7 @@
       "media": "https://kaviaalaya.in/",
       "role": "Website development & SEO",
       "category": "Website",
-      "image": "",
+      "image": "/images/kaviaalaya-site.jpg",
       "kind": "textile",
       "status": "Live project"
     },
@@ -18,7 +18,7 @@
       "media": "#home",
       "role": "Design & development",
       "category": "Website",
-      "image": "",
+      "image": "/images/leo-site.jpg",
       "kind": "studio",
       "status": "Current build"
     },
