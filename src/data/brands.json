@@ -1,50 +1,7 @@
 [
-  {
-    "name": "WordPress",
-    "file": ""
-  },
-  {
-    "name": "WooCommerce",
-    "file": ""
-  },
-  {
-    "name": "React",
-    "file": ""
-  },
-  {
-    "name": "Framer Motion",
-    "file": ""
-  },
-  {
-    "name": "GSAP",
-    "file": ""
-  },
-  {
-    "name": "Figma",
-    "file": ""
-  },
-  {
-    "name": "Search Console",
-    "file": ""
-  },
-  {
-    "name": "Photoshop",
-    "file": ""
-  },
-  {
-    "name": "Illustrator",
-    "file": ""
-  },
-  {
-    "name": "Premiere Pro",
-    "file": ""
-  },
-  {
-    "name": "Canva",
-    "file": ""
-  },
-  {
-    "name": "ChatGPT",
-    "file": ""
-  }
+  {"name":"Figma","category":"Design","description":"Interface design and prototypes.","file":"/logos/figma.svg","url":"https://www.figma.com/"},
+  {"name":"React","category":"Development","description":"Flexible, interactive web interfaces.","file":"/logos/react.svg","url":"https://react.dev/"},
+  {"name":"WordPress","category":"Content","description":"Websites that are straightforward to manage.","file":"/logos/wordpress.png","url":"https://wordpress.org/"},
+  {"name":"WooCommerce","category":"Commerce","description":"Storefronts built around the customer journey.","file":"/logos/woo.png","url":"https://woocommerce.com/"},
+  {"name":"Cloudflare","category":"Delivery","description":"Performance and delivery at the edge.","file":"/logos/cloudflare.svg","url":"https://www.cloudflare.com/"}
 ]

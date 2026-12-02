@@ -1,2 +1,5 @@
-# Work With Leo / all five phases
-All requested sections implemented in the preview branch. Existing production is unchanged. The actual data engineering, film assets, portrait, contact details, and real product are not confirmed; the equivalent interaction demos are explicitly identified. CMS profile and project data are in src/data. Build npm ci then npm run build. Preview is noindex. Browser and Lighthouse verification are separate from build success.
+# Work With Leo preview status
+
+This preview branch retains the portrait hero, motion switch, workflow studies, horizontal agents reveal and responsive layout. The project showcase has been replaced by a toolkit; service and contact sections no longer repeat project images. Production `main` is separate.
+
+Build with `npm ci && npm run build`. The preview is `noindex,nofollow`. Contact channels are not yet configured, and the concept interactions are labeled as such. Logo sources are recorded in `LOGO-SOURCES.md`.
