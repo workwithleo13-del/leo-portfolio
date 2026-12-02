@@ -10,8 +10,8 @@ npm run build
 npm run preview
 ```
 
-The preview build uses `src/app.jsx` and `src/extras.jsx` through `scripts/build.mjs`. `index.html` points to the generated `dist/Asset/dist/app.js` and `app.css`. `src/App.tsx` and the older Vite sections are legacy files and are not part of this preview build.
+The preview build uses `src/fresh.jsx` and `src/fresh.css` through `scripts/build.mjs`. `index.html` points to the generated `dist/Asset/dist/app.js` and `app.css`. The earlier page files and Vite sections are retained as legacy files and are not part of this preview build.
 
-The preview includes a `noindex,nofollow` robots directive. The contact form opens a prepared email or WhatsApp draft; the visitor reviews and sends it in that app. The contact number is formatted with India's `+91` country code for WhatsApp.
+The preview includes a `noindex,nofollow` robots directive. Contact links open email or WhatsApp; the visitor writes and sends their message in that app. The contact number is formatted with India's `+91` country code for WhatsApp.
 
 See [LOGO-SOURCES.md](LOGO-SOURCES.md) for the toolkit artwork sources.
