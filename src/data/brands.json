@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "WordPress",
+    "file": ""
+  },
+  {
+    "name": "WooCommerce",
+    "file": ""
+  },
+  {
+    "name": "React",
+    "file": ""
+  },
+  {
+    "name": "Framer Motion",
+    "file": ""
+  },
+  {
+    "name": "GSAP",
+    "file": ""
+  },
+  {
+    "name": "Figma",
+    "file": ""
+  },
+  {
+    "name": "Search Console",
+    "file": ""
+  },
+  {
+    "name": "Photoshop",
+    "file": ""
+  },
+  {
+    "name": "Illustrator",
+    "file": ""
+  },
+  {
+    "name": "Premiere Pro",
+    "file": ""
+  },
+  {
+    "name": "Canva",
+    "file": ""
+  },
+  {
+    "name": "ChatGPT",
+    "file": ""
+  }
+]
