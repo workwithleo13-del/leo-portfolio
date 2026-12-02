@@ -12,3 +12,5 @@ The Figma SVG view box and WordPress PNG transparency were trimmed to remove emp
 | Cloudflare | Cloud mark (`public/logos/cloudflare.svg`) | [Cloudflare documentation artwork](https://github.com/cloudflare/cloudflare-docs/blob/production/public/logo.svg) |
 
 Brand names and artwork remain the property of their respective owners.
+
+Shopify and Canva appear as linked text in the toolkit. Their names identify the platforms; no logo files are used. See [Shopify's brand guidance](https://www.shopify.com/brand-assets) and [Canva's logo announcement](https://www.canva.com/newsroom/news/new-logo-canva/).

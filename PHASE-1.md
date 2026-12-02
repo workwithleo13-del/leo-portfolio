@@ -1,5 +1,5 @@
 # Work With Leo preview status
 
-This preview branch retains the portrait hero, motion switch, workflow studies, horizontal agents reveal and responsive layout. The project showcase has been replaced by a toolkit; service and contact sections no longer repeat project images. Production `main` is separate.
+This preview branch retains the portrait hero, motion switch, horizontal reveal and responsive layout. It leads with client pain points and services, presents tools in grouped rows, and makes email and WhatsApp direct contact options. Production `main` is separate.
 
-Build with `npm ci && npm run build`. The preview is `noindex,nofollow`. Contact channels are not yet configured, and the concept interactions are labeled as such. Logo sources are recorded in `LOGO-SOURCES.md`.
+Build with `npm ci && npm run build`. The preview is `noindex,nofollow`. The contact form creates a draft rather than sending automatically. Logo sources are recorded in `LOGO-SOURCES.md`.
