@@ -1,0 +1,2 @@
+# Portrait-led portfolio revision
+Reference: https://www.dennissnellenberg.com/ (public reference, not a source-code copy). Visual direction: edge-to-edge neutral portrait hero, moving oversize name, small corner role labels, sparse header and an editorial introduction. Original Leo photograph cropped using alpha threshold, 736 × 935 transparent WebP. No invented location, awards or contacts. Existing archive, agent reveal, motion switch, workflow and CMS remain. Preview noindex; production unchanged.
