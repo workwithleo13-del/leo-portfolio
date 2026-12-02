@@ -33,6 +33,19 @@ a.tool-item:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
 .tool-name{min-width:0;font-size:15px;font-weight:500;line-height:1.3}
 .tool-group:nth-child(2) .tool-item:first-child{grid-column:span 2}
 .toolkit-note{margin:18px 0 0;color:var(--muted);font-size:12px;line-height:1.5}
+.faq-section>.eyebrow,.faq-section .eyebrow{padding-bottom:20px;border-bottom:1px solid var(--line)}
+.faq-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,100px);padding-top:30px}
+.faq-layout h2{font-size:clamp(40px,5vw,72px);font-weight:500;letter-spacing:-.06em;line-height:1.05;max-width:600px;margin:0}
+.faq-layout>div>p{color:var(--muted);line-height:1.6;max-width:370px;margin:24px 0}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;font-size:18px;font-weight:500}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary span{font-size:24px;color:var(--coral)}
+.faq-list details[open] summary span{transform:rotate(45deg)}
+.faq-list summary:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.faq-list details p{margin:0 0 24px;color:var(--muted);line-height:1.6;max-width:520px}
+@media(max-width:800px){.faq-layout{grid-template-columns:1fr;gap:35px}}
 .about-value{border-top:1px solid var(--line)}
 .about-value>.eyebrow{margin:22px 0 8px}
 .about-value>div{display:grid;grid-template-columns:32px minmax(0,1fr);gap:5px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
