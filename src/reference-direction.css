@@ -1,0 +1,28 @@
+/* Original Work With Leo direction, informed by Two26's bold type and warm palette. */
+:root{--page:#f1ece4;--panel:#e5dfd5;--ink:#211f1b;--muted:#5c5850;--line:#c6bfb3;--coral:#bd4629;--peach:#bd4629}
+body{background:var(--page);color:var(--ink)}
+.header,.portrait-hero,.header .mobile-nav{background:#ded7cb}
+.header .nav-cta{background:#25221e;border-color:#25221e;color:#fff}
+.portrait-name{color:#f8f5ee}.portrait-name-loop span{font-weight:700;letter-spacing:-.075em}
+.portrait-role p{font-weight:600;letter-spacing:-.06em}
+.portrait-intro{background:var(--page)}
+.intro-disc{background:#bc4629;color:#fff}
+.ticker{background:#292621;border-color:#292621}.ticker-group span,.ticker b{color:#f0eae0}
+.wide-section,.chapter-section,.agent-section,.full-footer{border-color:var(--line)}
+.heading-row h2,.agent-pin .heading-row h2,.faq-layout h2{font-weight:700;letter-spacing:-.065em}
+.section-heading>.eyebrow{border-color:var(--line)}
+.section-copy,.pain-outcome,.services-section .service-card p,.toolkit-note,.contact-guidance,.faq-list details p,.about-value>div p{color:var(--muted)}
+.pain-section .heading-row h2{color:#a83f27}
+.pain-card h3,.service-card h3,.tool-group-heading p{font-weight:600}
+.service-image figcaption{background:#26221ed9;color:#fff}
+.tool-item{background:#e7e0d5;border-color:#c4bbae}.tool-symbol{background:#f8f5ed}
+a.tool-item:hover,a.tool-item:focus-visible{background:#ded2c3;border-color:#a83f27}
+.panel,.contact-form{background:#e8e1d7;border-color:#c4bbae}
+.contact-form input,.contact-form textarea,.contact-form select{background:#f7f3ec;color:#211f1b;border-color:#a9a095}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#6c665e}
+.primary-cta,.nav-cta{background:#292621;color:#fff;border-color:#292621}
+.primary-cta:hover,.nav-cta:hover{background:#a83f27;border-color:#a83f27;color:#fff}
+.contact-details .contact-links a{color:#211f1b}.contact-details .contact-links a:hover{color:#a83f27}
+.agent-card,.agent-card h3,.agent-link,.agent-kicker{color:var(--ink)}
+.full-footer{background:var(--page)}.footer-mark span{color:#a83f27}
+html[data-motion=off] .service-card{background:transparent}
