@@ -1,17 +1,24 @@
-# Work With Leo preview
+# Work With Leo
 
-This branch contains the portrait-led Work With Leo freelancer preview. It leads with client problems, services and a direct contact route, then shows the tools and working process. The former project archive and repeated project images have been removed.
+Independent web design and development portfolio built with React and Vite.
 
-## Build
+## Run locally
 
-```sh
+```bash
 npm ci
-npm run build
-npm run preview
+npm run dev
 ```
 
-The preview build uses `src/fresh.jsx` and `src/fresh.css` through `scripts/build.mjs`. `index.html` points to the generated `dist/Asset/dist/app.js` and `app.css`. The earlier page files and Vite sections are retained as legacy files and are not part of this preview build.
+`npm run build` creates the production site in `dist/`. `npm run lint` checks the active experience components. The active entry is `src/Experience.jsx`; older experiments in `src/` remain as project history and are not part of this build.
 
-The preview includes a `noindex,nofollow` robots directive. Contact links open email or WhatsApp; the visitor writes and sends their message in that app. The contact number is formatted with India's `+91` country code for WhatsApp.
+## Motion
 
-See [LOGO-SOURCES.md](LOGO-SOURCES.md) for the toolkit artwork sources.
+The hero's optional 3D field uses Three.js and loads separately from the main page. GSAP animates the page's short reveals. Lenis coordinates smooth scrolling with ScrollTrigger. The Motion switch saves its setting locally. System reduced-motion preferences take precedence. When motion is off or WebGL cannot start, a static hero visual remains, and the page uses native scrolling.
+
+## Content
+
+The contact details and portrait come from `src/data/profile.json` and `public/images/leo-portrait.webp`. Kaviaalaya.in is presented as a previously shared live work sample; this portfolio does not claim an unverified role or outcome. Aero Drift is labeled as an independent study. The contact form opens an email or WhatsApp draft and does not send from the page.
+
+## Design references
+
+The design research used the official live sites of [Lama Lama](https://lamalama.com/), [Nothin’](https://www.noth.in/), [Pacôme Pertant](https://pacomepertant.com/) and [Lenis](https://lenis.dev/). These are third-party references, not Work With Leo projects.
