@@ -1,73 +1,24 @@
-# React + TypeScript + Vite
+# Work With Leo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Independent web design and development portfolio built with React and Vite.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm ci
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+`npm run build` creates the production site in `dist/`. `npm run lint` checks the active experience components. The active entry is `src/Experience.jsx`; older experiments in `src/` remain as project history and are not part of this build.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Motion
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+The hero's optional 3D field uses Three.js and loads separately from the main page. GSAP animates the page's short reveals. Lenis coordinates smooth scrolling with ScrollTrigger. The Motion switch saves its setting locally. System reduced-motion preferences take precedence. When motion is off or WebGL cannot start, a static hero visual remains, and the page uses native scrolling.
+
+## Content
+
+The contact details and portrait come from `src/data/profile.json` and `public/images/leo-portrait.webp`. Kaviaalaya.in is presented as a previously shared live work sample; this portfolio does not claim an unverified role or outcome. Aero Drift is labeled as an independent study. The contact form opens an email or WhatsApp draft and does not send from the page.
+
+## Design references
+
+The design research used the official live sites of [Lama Lama](https://lamalama.com/), [Nothin’](https://www.noth.in/), [Pacôme Pertant](https://pacomepertant.com/) and [Lenis](https://lenis.dev/). These are third-party references, not Work With Leo projects.

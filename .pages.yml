@@ -1,0 +1,37 @@
+media:
+  input: public/images
+  output: /images
+content:
+  - name: profile
+    label: Studio profile
+    type: file
+    path: src/data/profile.json
+    fields:
+      - { name: name, label: Display name, type: string }
+      - { name: roles, label: Roles, type: string }
+      - { name: bio, label: Bio, type: text }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: email, label: Public email, type: string }
+      - { name: whatsapp, label: Public WhatsApp (country code), type: string }
+      - { name: instagram, label: Instagram URL, type: string }
+      - { name: portrait, label: Portrait, type: image }
+  - name: projects
+    label: Projects
+    type: file
+    path: src/data/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: description, label: Description, type: text }
+          - { name: type, label: Type, type: string }
+          - { name: category, label: Category, type: string }
+          - { name: role, label: Role, type: string }
+          - { name: media, label: URL or video ID, type: string }
+          - { name: image, label: Image, type: image }
+          - { name: kind, label: Visual style, type: string }
+          - { name: status, label: Status, type: string }

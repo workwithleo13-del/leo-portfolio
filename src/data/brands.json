@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Figma",
+    "group": "Design",
+    "file": "/logos/figma.svg",
+    "url": "https://www.figma.com/"
+  },
+  {
+    "name": "Canva",
+    "group": "Design",
+    "file": "",
+    "url": "https://www.canva.com/"
+  },
+  {
+    "name": "HTML / CSS / JavaScript",
+    "group": "Development",
+    "file": "",
+    "url": ""
+  },
+  {
+    "name": "React",
+    "group": "Development",
+    "file": "/logos/react.svg",
+    "url": "https://react.dev/"
+  },
+  {
+    "name": "WordPress",
+    "group": "Development",
+    "file": "/logos/wordpress.png",
+    "url": "https://wordpress.org/"
+  },
+  {
+    "name": "Shopify",
+    "group": "Commerce",
+    "file": "",
+    "url": "https://www.shopify.com/"
+  },
+  {
+    "name": "WooCommerce",
+    "group": "Commerce",
+    "file": "/logos/woo.png",
+    "url": "https://woocommerce.com/"
+  },
+  {
+    "name": "Cloudflare",
+    "group": "Commerce",
+    "file": "/logos/cloudflare.svg",
+    "url": "https://www.cloudflare.com/"
+  }
+]
